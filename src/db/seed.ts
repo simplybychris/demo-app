@@ -1,0 +1,58 @@
+import type { Category } from '../types';
+
+export const seedCategories: Category[] = [
+  {
+    id: 'jedzenie',
+    name: 'Jedzenie',
+    color: '#10B981',
+    colorLight: '#ECFDF5',
+    icon: 'shopping-cart',
+    isBuiltIn: true,
+    sortOrder: 1,
+  },
+  {
+    id: 'transport',
+    name: 'Transport',
+    color: '#4F46E5',
+    colorLight: '#EEF2FF',
+    icon: 'car',
+    isBuiltIn: true,
+    sortOrder: 2,
+  },
+  {
+    id: 'rozrywka',
+    name: 'Rozrywka',
+    color: '#8B5CF6',
+    colorLight: '#F5F3FF',
+    icon: 'gamepad-2',
+    isBuiltIn: true,
+    sortOrder: 3,
+  },
+  {
+    id: 'dom',
+    name: 'Dom',
+    color: '#F59E0B',
+    colorLight: '#FFFBEB',
+    icon: 'home',
+    isBuiltIn: true,
+    sortOrder: 4,
+  },
+  {
+    id: 'zdrowie',
+    name: 'Zdrowie',
+    color: '#F97066',
+    colorLight: '#FEF2F2',
+    icon: 'heart-pulse',
+    isBuiltIn: true,
+    sortOrder: 5,
+  },
+  {
+    id: 'inne',
+    name: 'Inne',
+    color: '#94A3B8',
+    colorLight: '#F1F5F9',
+    icon: 'package',
+    isBuiltIn: true,
+    sortOrder: 6,
+  },
+];

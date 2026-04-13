@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  --color-bg: #F0F4F8;
+  --color-bg-card: #FAFBFD;
+  --color-bg-dark: #0F172A;
+  --color-bg-dark-card: #1E293B;
+
+  --color-primary: #4F46E5;
+  --color-primary-light: #EEF2FF;
+  --color-accent: #F97066;
+  --color-accent-light: #FEF2F2;
+
+  --color-text: #1E293B;
+  --color-text-muted: #94A3B8;
+
+  --color-cat-jedzenie: #10B981;
+  --color-cat-jedzenie-light: #ECFDF5;
+  --color-cat-transport: #4F46E5;
+  --color-cat-transport-light: #EEF2FF;
+  --color-cat-rozrywka: #8B5CF6;
+  --color-cat-rozrywka-light: #F5F3FF;
+  --color-cat-dom: #F59E0B;
+  --color-cat-dom-light: #FFFBEB;
+  --color-cat-zdrowie: #F97066;
+  --color-cat-zdrowie-light: #FEF2F2;
+  --color-cat-inne: #94A3B8;
+  --color-cat-inne-light: #F1F5F9;
+
+  --radius-card: 28px;
+  --radius-icon: 20px;
+  --radius-btn: 12px;
+  --radius-sm: 8px;
+
+  --shadow-card: 0 4px 24px -4px rgba(79, 70, 229, 0.06);
+  --shadow-card-hover: 0 8px 32px -4px rgba(79, 70, 229, 0.1);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: var(--color-bg-dark);
+    color: #E2E8F0;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-text-muted);
+  border-radius: 3px;
+}
